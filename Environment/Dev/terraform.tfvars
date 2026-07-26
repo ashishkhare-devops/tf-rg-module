@@ -13,7 +13,11 @@ resource_groups = {
   name = "rg-sonu"
   location = "centralindia"
  }
-
+ 
+ rg4 ={
+  name = "rg-monu"
+  location = "eastus"
+ }
 }
 
 
